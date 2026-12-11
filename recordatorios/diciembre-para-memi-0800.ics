@@ -1,0 +1,318 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Memi//Diciembre//ES
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Un diciembre para Memi
+BEGIN:VEVENT
+UID:memi-diciembre-2026-1-08@calendario
+DTSTAMP:20261201T000000Z
+DTSTART:20261201T080000
+DURATION:PT15M
+SUMMARY:🎁 Regalo 1: Nube te espera
+DESCRIPTION:Ya está el regalo de hoy. Abrí Un diciembre para Memi desde la pantalla de inicio.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Regalo del día 1
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:memi-diciembre-2026-2-08@calendario
+DTSTAMP:20261201T000000Z
+DTSTART:20261202T080000
+DURATION:PT15M
+SUMMARY:🎁 Regalo 2: Nube te espera
+DESCRIPTION:Ya está el regalo de hoy. Abrí Un diciembre para Memi desde la pantalla de inicio.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Regalo del día 2
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:memi-diciembre-2026-3-08@calendario
+DTSTAMP:20261201T000000Z
+DTSTART:20261203T080000
+DURATION:PT15M
+SUMMARY:🎁 Regalo 3: Nube te espera
+DESCRIPTION:Ya está el regalo de hoy. Abrí Un diciembre para Memi desde la pantalla de inicio.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Regalo del día 3
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:memi-diciembre-2026-4-08@calendario
+DTSTAMP:20261201T000000Z
+DTSTART:20261204T080000
+DURATION:PT15M
+SUMMARY:🎁 Regalo 4: Nube te espera
+DESCRIPTION:Ya está el regalo de hoy. Abrí Un diciembre para Memi desde la pantalla de inicio.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Regalo del día 4
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:memi-diciembre-2026-5-08@calendario
+DTSTAMP:20261201T000000Z
+DTSTART:20261205T080000
+DURATION:PT15M
+SUMMARY:🎁 Regalo 5: Nube te espera
+DESCRIPTION:Ya está el regalo de hoy. Abrí Un diciembre para Memi desde la pantalla de inicio.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Regalo del día 5
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:memi-diciembre-2026-6-08@calendario
+DTSTAMP:20261201T000000Z
+DTSTART:20261206T080000
+DURATION:PT15M
+SUMMARY:🎁 Regalo 6: Nube te espera
+DESCRIPTION:Ya está el regalo de hoy. Abrí Un diciembre para Memi desde la pantalla de inicio.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Regalo del día 6
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:memi-diciembre-2026-7-08@calendario
+DTSTAMP:20261201T000000Z
+DTSTART:20261207T080000
+DURATION:PT15M
+SUMMARY:🎁 Regalo 7: Nube te espera
+DESCRIPTION:Ya está el regalo de hoy. Abrí Un diciembre para Memi desde la pantalla de inicio.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Regalo del día 7
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:memi-diciembre-2026-8-08@calendario
+DTSTAMP:20261201T000000Z
+DTSTART:20261208T080000
+DURATION:PT15M
+SUMMARY:🎁 Regalo 8: Nube te espera
+DESCRIPTION:Ya está el regalo de hoy. Abrí Un diciembre para Memi desde la pantalla de inicio.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Regalo del día 8
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:memi-diciembre-2026-9-08@calendario
+DTSTAMP:20261201T000000Z
+DTSTART:20261209T080000
+DURATION:PT15M
+SUMMARY:🎁 Regalo 9: Nube te espera
+DESCRIPTION:Ya está el regalo de hoy. Abrí Un diciembre para Memi desde la pantalla de inicio.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Regalo del día 9
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:memi-diciembre-2026-10-08@calendario
+DTSTAMP:20261201T000000Z
+DTSTART:20261210T080000
+DURATION:PT15M
+SUMMARY:🎁 Regalo 10: Nube te espera
+DESCRIPTION:Ya está el regalo de hoy. Abrí Un diciembre para Memi desde la pantalla de inicio.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Regalo del día 10
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:memi-diciembre-2026-11-08@calendario
+DTSTAMP:20261201T000000Z
+DTSTART:20261211T080000
+DURATION:PT15M
+SUMMARY:🎁 Regalo 11: Nube te espera
+DESCRIPTION:Ya está el regalo de hoy. Abrí Un diciembre para Memi desde la pantalla de inicio.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Regalo del día 11
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:memi-diciembre-2026-12-08@calendario
+DTSTAMP:20261201T000000Z
+DTSTART:20261212T080000
+DURATION:PT15M
+SUMMARY:🎁 Regalo 12: Nube te espera
+DESCRIPTION:Ya está el regalo de hoy. Abrí Un diciembre para Memi desde la pantalla de inicio.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Regalo del día 12
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:memi-diciembre-2026-13-08@calendario
+DTSTAMP:20261201T000000Z
+DTSTART:20261213T080000
+DURATION:PT15M
+SUMMARY:🎁 Regalo 13: Nube te espera
+DESCRIPTION:Ya está el regalo de hoy. Abrí Un diciembre para Memi desde la pantalla de inicio.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Regalo del día 13
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:memi-diciembre-2026-14-08@calendario
+DTSTAMP:20261201T000000Z
+DTSTART:20261214T080000
+DURATION:PT15M
+SUMMARY:🎁 Regalo 14: Nube te espera
+DESCRIPTION:Ya está el regalo de hoy. Abrí Un diciembre para Memi desde la pantalla de inicio.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Regalo del día 14
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:memi-diciembre-2026-15-08@calendario
+DTSTAMP:20261201T000000Z
+DTSTART:20261215T080000
+DURATION:PT15M
+SUMMARY:🎁 Regalo 15: Nube te espera
+DESCRIPTION:Ya está el regalo de hoy. Abrí Un diciembre para Memi desde la pantalla de inicio.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Regalo del día 15
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:memi-diciembre-2026-16-08@calendario
+DTSTAMP:20261201T000000Z
+DTSTART:20261216T080000
+DURATION:PT15M
+SUMMARY:🎁 Regalo 16: Nube te espera
+DESCRIPTION:Ya está el regalo de hoy. Abrí Un diciembre para Memi desde la pantalla de inicio.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Regalo del día 16
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:memi-diciembre-2026-17-08@calendario
+DTSTAMP:20261201T000000Z
+DTSTART:20261217T080000
+DURATION:PT15M
+SUMMARY:🎁 Regalo 17: Nube te espera
+DESCRIPTION:Ya está el regalo de hoy. Abrí Un diciembre para Memi desde la pantalla de inicio.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Regalo del día 17
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:memi-diciembre-2026-18-08@calendario
+DTSTAMP:20261201T000000Z
+DTSTART:20261218T080000
+DURATION:PT15M
+SUMMARY:🎁 Regalo 18: Nube te espera
+DESCRIPTION:Ya está el regalo de hoy. Abrí Un diciembre para Memi desde la pantalla de inicio.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Regalo del día 18
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:memi-diciembre-2026-19-08@calendario
+DTSTAMP:20261201T000000Z
+DTSTART:20261219T080000
+DURATION:PT15M
+SUMMARY:🎁 Regalo 19: Nube te espera
+DESCRIPTION:Ya está el regalo de hoy. Abrí Un diciembre para Memi desde la pantalla de inicio.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Regalo del día 19
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:memi-diciembre-2026-20-08@calendario
+DTSTAMP:20261201T000000Z
+DTSTART:20261220T080000
+DURATION:PT15M
+SUMMARY:🎁 Regalo 20: Nube te espera
+DESCRIPTION:Ya está el regalo de hoy. Abrí Un diciembre para Memi desde la pantalla de inicio.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Regalo del día 20
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:memi-diciembre-2026-21-08@calendario
+DTSTAMP:20261201T000000Z
+DTSTART:20261221T080000
+DURATION:PT15M
+SUMMARY:🎁 Regalo 21: Nube te espera
+DESCRIPTION:Ya está el regalo de hoy. Abrí Un diciembre para Memi desde la pantalla de inicio.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Regalo del día 21
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:memi-diciembre-2026-22-08@calendario
+DTSTAMP:20261201T000000Z
+DTSTART:20261222T080000
+DURATION:PT15M
+SUMMARY:🎁 Regalo 22: Nube te espera
+DESCRIPTION:Ya está el regalo de hoy. Abrí Un diciembre para Memi desde la pantalla de inicio.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Regalo del día 22
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:memi-diciembre-2026-23-08@calendario
+DTSTAMP:20261201T000000Z
+DTSTART:20261223T080000
+DURATION:PT15M
+SUMMARY:🎁 Regalo 23: Nube te espera
+DESCRIPTION:Ya está el regalo de hoy. Abrí Un diciembre para Memi desde la pantalla de inicio.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Regalo del día 23
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:memi-diciembre-2026-24-08@calendario
+DTSTAMP:20261201T000000Z
+DTSTART:20261224T080000
+DURATION:PT15M
+SUMMARY:🎁 Regalo 24: Nube te espera
+DESCRIPTION:Ya está el regalo de hoy. Abrí Un diciembre para Memi desde la pantalla de inicio.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Regalo del día 24
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
